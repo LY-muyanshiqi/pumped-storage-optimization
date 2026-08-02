@@ -1,0 +1,191 @@
+{
+  "report_version": "v2",
+  "scenario": "榆林能源化工园区 - 镇安抽水蓄能电站 (1400MW)",
+  "method": "净负荷波动外推法 (基于陕西NSLDE实测)",
+  "1_scenario_params": {
+    "shaanxi_baseline": {
+      "thermal_capacity_mw": 30000,
+      "avg_load_mw": 26715,
+      "peak_valley_ratio": 0.35,
+      "pumped_storage_mw": 1400,
+      "annual_carbon_wan_ton": 9500,
+      "annual_reduction_wan_ton": 0.42,
+      "reduction_rate_percent": 0.46,
+      "reduction_rate_dispatchable_percent": 0.46
+    },
+    "yulin_park": {
+      "name": "榆林能源化工园区",
+      "ps_name": "镇安抽水蓄能电站",
+      "thermal_capacity_mw": 20000,
+      "pumped_storage_mw": 1400,
+      "avg_load_mw": 10250,
+      "peak_valley_ratio": 0.3,
+      "wind_capacity_mw": 1000,
+      "pv_capacity_mw": 1000,
+      "wind_annual_hours": 2200,
+      "pv_annual_hours": 1200,
+      "carbon_intensity_rated": 0.8,
+      "carbon_intensity_deep": 0.92,
+      "carbon_intensity_oil": 1.05,
+      "process_emission_ratio": 0.3,
+      "ccer_price": 90,
+      "avg_electricity_price": 0.32,
+      "thermal_annual_hours": 5600,
+      "tou_peak_premium": 1.7,
+      "tou_valley_discount": 0.3
+    },
+    "note": "榆林新能源装机占比>50%但发电量占比~30%，火电仍为主力电源。镇安抽蓄(1400MW)2024年12月投产。"
+  },
+  "2_net_load_analysis": {
+    "load_range_mw": 3075.0,
+    "renewable_range_mw": 155.0,
+    "net_load_range_mw": 3079.0,
+    "net_load_pv_ratio_percent": 30.0,
+    "ps_coverage_percent": 45.5,
+    "formula": "sqrt(load_range^2 + renewable_range^2)"
+  },
+  "3_carbon_accounting": {
+    "total_electricity_gwh": 89790.0,
+    "thermal_generation_gwh": 86390.0,
+    "thermal_generation_ratio_percent": 96.2,
+    "renewable_generation_gwh": 3400.0,
+    "renewable_generation_ratio_percent": 3.8,
+    "avg_carbon_intensity_tco2_per_mwh": 0.8860000000000001,
+    "annual_carbon_total_wan_ton": 7654.15,
+    "dispatchable_carbon_wan_ton": 5357.91,
+    "process_carbon_wan_ton": 2296.25,
+    "annual_reduction_ton": 7193.6,
+    "annual_reduction_wan_ton": 0.7194,
+    "reduction_rate_total_percent": 0.0094,
+    "reduction_rate_dispatchable_percent": 0.0134,
+    "positive_days_ratio_percent": 95
+  },
+  "3_3_comparison_with_shaanxi": {
+    "dimensions": {
+      "thermal_capacity_mw": {
+        "shaanxi": 30000,
+        "park": 20000,
+        "impact": "榆林火电占比高 -> 调峰碳锁定效应显著"
+      },
+      "ps_thermal_ratio_percent": {
+        "shaanxi": 4.7,
+        "park": 7.0,
+        "impact": "park favorable"
+      },
+      "net_load_range_mw": {
+        "shaanxi": 9350.0,
+        "park": 3079.0,
+        "impact": "park favorable"
+      },
+      "net_load_pv_ratio_percent": {
+        "shaanxi": 35,
+        "park": 30.0,
+        "impact": "park lower -> unfavorable"
+      },
+      "annual_carbon_base_wan_ton": {
+        "shaanxi": 9500,
+        "park": 7654.15,
+        "impact": "榆林煤化工碳排放基数大 -> 减排空间对应大"
+      },
+      "process_emission_ratio_percent": {
+        "shaanxi": 0,
+        "park": 30.0,
+        "impact": "榆林过程排放30%不可调 -> 需聚焦可调排放"
+      }
+    },
+    "conclusion": "榆林园区vs陕西省级对比: (1)碳排放基数(coal_base), (2)煤化工过程排放30%不可调, (3)镇安抽蓄1400MW为陕西基准案例, (4)分时电价新政(陕发改价格[2025]1034号)午间谷段11:00-14:00为抽蓄最佳窗口"
+  },
+  "4_renewable_absorption": {
+    "renewable_capacity_mw": 2000,
+    "annual_generation_yi_kwh": 0.34,
+    "curtailment_no_ps_yi_kwh": 4.08,
+    "curtailment_no_ps_rate_percent": 12.0,
+    "curtailment_cause": "午间光伏出力高峰叠加风电波动，超出负荷消纳能力",
+    "absorbed_by_ps_yi_kwh": 3.57,
+    "curtailment_with_ps_yi_kwh": 0.51,
+    "curtailment_with_ps_rate_percent": 1.5,
+    "absorb_rate_no_ps_percent": 88.0,
+    "absorb_rate_with_ps_percent": 98.5,
+    "absorb_increase_conservative_pp": 10.5,
+    "absorb_increase_comprehensive_pp": 14.3,
+    "annual_electricity_revenue_yi_yuan": 1.14,
+    "note": "保守口径10.7pp; 14.3pp含风光互补优化间接效应"
+  },
+  "5_ccer_carbon_trading": {
+    "methodology": "生态环境部CCER自愿减排方法学体系 + 基准线法",
+    "carbon_price_source": "全国碳排放权交易市场2026年均价 70元/tCO2",
+    "scenarios": {
+      "conservative": {
+        "description": "低碳价情景",
+        "price_yuan_per_ton": 30,
+        "annual_revenue_wan_yuan": 21.58,
+        "npv_10yr_wan_yuan": 166.64
+      },
+      "base": {
+        "description": "基准情景 (2026.7.16全国碳市场收盘价90元/t)",
+        "price_yuan_per_ton": 90,
+        "annual_revenue_wan_yuan": 64.74,
+        "npv_10yr_wan_yuan": 499.92
+      },
+      "optimistic": {
+        "description": "乐观情景 (CBAM驱动碳价上涨)",
+        "price_yuan_per_ton": 200,
+        "annual_revenue_wan_yuan": 143.87,
+        "npv_10yr_wan_yuan": 1110.94
+      }
+    },
+    "development_strategy": {
+      "project_scale": "7193.6 tCO2/year",
+      "development_cost_range_wan_yuan": "30-50",
+      "base_revenue_wan_yuan": 64.74,
+      "economic_assessment": "marginally viable at base carbon price of 70 yuan/t",
+      "recommended_strategies": [
+        "园区级整合：将抽蓄减碳与新能源消纳提升、碳足迹认证等合并为园区级碳资产包",
+        "碳普惠机制：对接陕西地方碳普惠平台，降低开发门槛",
+        "企业碳中和：面向榆林煤化工等高排放企业，提供就近碳中和服务",
+        "分时电价套利：利用陕发改价格[2025]1034号峰谷价差5.67倍，抽蓄日内套利增强经济性",
+        "前瞻布局：若碳价随CBAM和中欧碳市场联动上涨至200元/吨，年收益将大幅改善"
+      ]
+    }
+  },
+  "6_social_benefits": {
+    "items": {
+      "equivalent_trees": 399644.0,
+      "equivalent_households": 2877.0,
+      "coal_saved_ton": 2587.63,
+      "renewable_absorbed_additional_wan_kwh": 357.0,
+      "electricity_revenue_additional_yi_yuan": 1.14
+    },
+    "calculation_basis": {
+      "trees": "1 tree = 18 kgCO2/year",
+      "households": "1 urban household = 2.5 tCO2/year",
+      "coal": "1 ton standard coal = 2.78 tCO2"
+    }
+  },
+  "monthly_reduction_ton": {
+    "Jan": 647.4,
+    "Feb": 503.6,
+    "Mar": 503.6,
+    "Apr": 575.5,
+    "May": 647.4,
+    "Jun": 647.4,
+    "Jul": 719.4,
+    "Aug": 719.4,
+    "Sep": 575.5,
+    "Oct": 503.6,
+    "Nov": 575.5,
+    "Dec": 575.5
+  },
+  "tou_arbitrage": {
+    "policy": "陕发改价格[2025]1034号",
+    "execution_date": "2025-08-01",
+    "peak_premium": 1.7,
+    "valley_discount": 0.3,
+    "peak_valley_price_ratio": 5.7,
+    "daily_pump_energy_mwh": 5600,
+    "daily_gen_energy_mwh": 4200.0,
+    "annual_arbitrage_yi_yuan": 6.38,
+    "note": "午间低谷(11-14时)抽水 + 晚间高峰(16-23时)发电"
+  },
+  "generated_at": "2026-07-16"
+}

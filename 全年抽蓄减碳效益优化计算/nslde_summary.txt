@@ -1,0 +1,35 @@
+========== START: 26-Jul-2026 00:07:22 ==========
+========== ningxia (Zpump=600MW, cores=8) ==========
+Days: 365
+正在使用 'Processes' 配置文件启动并行池(parpool)...
+已连接到具有 8 个工作进程的并行池。
+Running NSLDE...
+NSLDE done in 100.7 min
+使用 'Processes' 配置文件的并行池正在关闭。
+Saving A matrix...
+Saved: ningxia_A_nslde.mat
+Valid days: 365/365
+Saved: ningxia_solution.txt, ningxia_z_gain.txt
+========== qinghai (Zpump=800MW, cores=8) ==========
+Days: 365
+正在使用 'Processes' 配置文件启动并行池(parpool)...
+已连接到具有 8 个工作进程的并行池。
+Running NSLDE...
+NSLDE done in 649.8 min
+使用 'Processes' 配置文件的并行池正在关闭。
+Saving A matrix...
+Saved: qinghai_A_nslde.mat
+Valid days: 365/365
+Saved: qinghai_solution.txt, qinghai_z_gain.txt
+========== gansu (Zpump=1400MW, cores=8) ==========
+Days: 365
+正在使用 'Processes' 配置文件启动并行池(parpool)...
+已连接到具有 8 个工作进程的并行池。
+Running NSLDE...
+NSLDE done in 130.3 min
+使用 'Processes' 配置文件的并行池正在关闭。
+Saving A matrix...
+Saved: gansu_A_nslde.mat
+Valid days: 365/365
+Saved: gansu_solution.txt, gansu_z_gain.txt
+========== ALL DONE: 26-Jul-2026 14:50:51 ==========

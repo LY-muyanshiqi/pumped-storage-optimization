@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1250">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+    </pattern>
+
+    <marker id="arrow-white" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <polygon points="0 0, 12 4, 0 8" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <polygon points="0 0, 12 4, 0 8" fill="#fb7185"/>
+    </marker>
+    <marker id="arrow-cyan" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <polygon points="0 0, 12 4, 0 8" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrow-cyan-b" markerWidth="14" markerHeight="9" refX="13" refY="4.5" orient="auto">
+      <polygon points="0 0, 14 4.5, 0 9" fill="#22d3ee"/>
+    </marker>
+    <marker id="arrow-emerald" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <polygon points="0 0, 12 4, 0 8" fill="#34d399"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <polygon points="0 0, 12 4, 0 8" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrow-violet" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <polygon points="0 0, 12 4, 0 8" fill="#a78bfa"/>
+    </marker>
+
+    <filter id="glow-rose">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <linearGradient id="grad-title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#0f172a"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="800" y="40" fill="url(#grad-title)" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle">抽水蓄能破解火电深度调峰碳锁定 — 机制逻辑图</text>
+  <text x="800" y="62" fill="#64748b" font-family="Arial, sans-serif" font-size="12" text-anchor="middle">Pumped Storage Breaking Peak-Shaving Carbon Lock-in · Mechanism &amp; Logic</text>
+
+  <!-- ============================================================ -->
+  <!-- REGION 1: 问题识别 -->
+  <!-- ============================================================ -->
+  <rect x="40" y="78" width="1520" height="235" rx="12" fill="none" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="10,5"/>
+  <rect x="40" y="78" width="1520" height="32" rx="12" fill="#fb7185" fill-opacity="0.15"/>
+  <rect x="40" y="94" width="1520" height="16" fill="#fb7185" fill-opacity="0.15"/>
+  <text x="60" y="100" fill="#fb7185" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="700">阶段一 · 问题识别 — 调峰碳锁定 (Peak-shaving Carbon Lock-in)</text>
+  <text x="1540" y="100" fill="#fb7185" font-family="Arial, sans-serif" font-size="11" text-anchor="end">可答辩</text>
+
+  <!-- Problem flow - Row 1 -->
+  <rect x="70" y="130" width="230" height="72" rx="8" fill="#0f172a" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="185" y="158" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="600" text-anchor="middle">风光大规模并网</text>
+  <text x="185" y="182" fill="#fb7185" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" text-anchor="middle">西北新能源装机 &gt;50%</text>
+
+  <path d="M 300 166 L 350 166" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="365" y="130" width="250" height="72" rx="8" fill="#0f172a" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="490" y="158" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="600" text-anchor="middle">火电被迫深度调峰</text>
+  <text x="490" y="182" fill="#fb7185" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" text-anchor="middle">负荷率 &lt;50% 低效区运行</text>
+
+  <path d="M 615 166 L 665 166" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="680" y="125" width="270" height="82" rx="8" fill="#0f172a" stroke="#fb7185" stroke-width="2.5" filter="url(#glow-rose)"/>
+  <text x="815" y="153" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" font-weight="700" text-anchor="middle">🔥 碳锁定效应</text>
+  <text x="815" y="176" fill="#fb7185" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" text-anchor="middle">度电煤耗 ↑30-40%</text>
+  <text x="815" y="196" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" text-anchor="middle">碳配额不区分负荷率 → 增量排放未被定价</text>
+
+  <path d="M 950 166 L 1000 166" stroke="#fb7185" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="1015" y="130" width="250" height="72" rx="8" fill="#0f172a" stroke="#fb7185" stroke-width="1.5"/>
+  <text x="1140" y="158" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="600" text-anchor="middle">新能源消纳与减碳矛盾</text>
+  <text x="1140" y="182" fill="#fb7185" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" text-anchor="middle">越消纳 → 火电越低效 → 碳强度越高</text>
+
+  <rect x="1300" y="130" width="220" height="72" rx="8" fill="#0f172a" stroke="#fb7185" stroke-width="1.2"/>
+  <text x="1410" y="158" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="600" text-anchor="middle">核心问题</text>
+  <text x="1410" y="182" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" text-anchor="middle">如何解开这个碳锁定？</text>
+
+  <!-- Big question arrow -->
+  <path d="M 800 310 L 800 340" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="8,4" marker-end="url(#arrow-amber)"/>
+  <text x="830" y="332" fill="#fbbf24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600">抽水蓄能如何介入？</text>
+
+  <!-- ============================================================ -->
+  <!-- REGION 2: 方法体系 -->
+  <!-- ============================================================ -->
+  <rect x="40" y="338" width="1520" height="300" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="10,5"/>
+  <rect x="40" y="338" width="1520" height="32" rx="12" fill="#22d3ee" fill-opacity="0.12"/>
+  <rect x="40" y="354" width="1520" height="16" fill="#22d3ee" fill-opacity="0.12"/>
+  <text x="60" y="360" fill="#22d3ee" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="700">阶段二 · 方法体系 — 三位一体技术路线 (数据驱动 + 多目标优化 + 经济性评价)</text>
+  <text x="1540" y="360" fill="#22d3ee" font-family="Arial, sans-serif" font-size="11" text-anchor="end">可执行</text>
+
+  <!-- DATA LAYER -->
+  <rect x="60" y="390" width="420" height="120" rx="8" fill="none" stroke="#60a5fa" stroke-width="1" stroke-dasharray="5,5"/>
+  <text x="75" y="412" fill="#60a5fa" font-family="Arial, sans-serif" font-size="11" font-weight="600">DATA LAYER · 数据层</text>
+
+  <rect x="80" y="425" width="185" height="65" rx="6" fill="#0f172a" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="172" y="450" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">四省全时序数据库</text>
+  <text x="172" y="470" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9" text-anchor="middle">8760h 逐时负荷 · 风光水出力</text>
+  <text x="172" y="484" fill="#64748b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="8" text-anchor="middle">Zenodo + 各省2023统计年报</text>
+
+  <rect x="280" y="425" width="185" height="65" rx="6" fill="#0f172a" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="372" y="450" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">火电分段碳排放</text>
+  <text x="372" y="470" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9" text-anchor="middle">负荷率 &gt;50% / 30-50% / &lt;30%</text>
+  <text x="372" y="484" fill="#64748b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="8" text-anchor="middle">三档差异化煤耗系数</text>
+
+  <!-- ALGORITHM LAYER -->
+  <rect x="505" y="390" width="460" height="120" rx="8" fill="none" stroke="#a78bfa" stroke-width="1" stroke-dasharray="5,5"/>
+  <text x="520" y="412" fill="#a78bfa" font-family="Arial, sans-serif" font-size="11" font-weight="600">ALGORITHM LAYER · 算法层</text>
+
+  <rect x="525" y="425" width="210" height="65" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="630" y="450" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">多目标优化双目标</text>
+  <text x="630" y="470" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" text-anchor="middle">min 火电调峰容量 · min 碳排放</text>
+  <text x="630" y="484" fill="#64748b" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">NSLDE / NSGA-II / NSGA-III / MOEA/D</text>
+
+  <rect x="750" y="425" width="200" height="65" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="850" y="450" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">三算法 Benchmark</text>
+  <text x="850" y="470" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" text-anchor="middle">IGD · Spacing · Hypervolume</text>
+  <text x="850" y="484" fill="#64748b" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">pymoo 0.6.2 统一框架</text>
+
+  <!-- MODEL LAYER -->
+  <rect x="990" y="390" width="545" height="120" rx="8" fill="none" stroke="#34d399" stroke-width="1" stroke-dasharray="5,5"/>
+  <text x="1005" y="412" fill="#34d399" font-family="Arial, sans-serif" font-size="11" font-weight="600">MODEL LAYER · 模型层</text>
+
+  <rect x="1010" y="425" width="240" height="65" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1130" y="450" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">抽蓄调度模型</text>
+  <text x="1130" y="470" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" text-anchor="middle">365天×24h 最优调度策略</text>
+  <text x="1130" y="484" fill="#64748b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="8" text-anchor="middle">1400MW · 4h蓄能 · η=75%</text>
+
+  <rect x="1265" y="425" width="250" height="65" rx="6" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1390" y="450" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">CCER 碳交易模型</text>
+  <text x="1390" y="470" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" text-anchor="middle">CM-004-V01 方法学</text>
+  <text x="1390" y="484" fill="#64748b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="8" text-anchor="middle">碳价敏感性 · NPV · IRR</text>
+
+  <!-- Connectors between layers -->
+  <path d="M 480 450 L 570 450" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <path d="M 480 465 L 570 465" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <path d="M 965 450 L 1055 450" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+  <path d="M 965 465 L 1055 465" stroke="#22d3ee" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- Key insight box -->
+  <rect x="60" y="525" width="1475" height="95" rx="8" fill="rgba(34,211,238,0.06)" stroke="#22d3ee" stroke-width="1"/>
+  <text x="800" y="550" fill="#22d3ee" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle">核心机制：抽水蓄能削峰填谷 → 火电稳定在高效区间 (50%-85% 负荷率) → 度电煤耗降低 → 碳锁定解开</text>
+
+  <!-- Mini flow -->
+  <rect x="120" y="568" width="220" height="36" rx="5" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="230" y="591" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="500" text-anchor="middle">风光大发 → 抽蓄抽水</text>
+
+  <rect x="400" y="568" width="240" height="36" rx="5" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="520" y="591" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="500" text-anchor="middle">火电无需深调 · 高效运行</text>
+
+  <rect x="700" y="568" width="220" height="36" rx="5" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="810" y="591" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="500" text-anchor="middle">负荷高峰 → 抽蓄放水</text>
+
+  <rect x="980" y="568" width="240" height="36" rx="5" fill="rgba(34,211,238,0.12)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="1100" y="591" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="500" text-anchor="middle">火电不超载 · 持续高效</text>
+
+  <path d="M 340 586 L 390 586" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrow-cyan-b)"/>
+  <path d="M 640 586 L 690 586" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrow-cyan-b)"/>
+  <path d="M 920 586 L 970 586" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrow-cyan-b)"/>
+
+  <!-- Big arrow to region 3 -->
+  <path d="M 800 636 L 800 666" stroke="#34d399" stroke-width="2.5" stroke-dasharray="8,4" marker-end="url(#arrow-emerald)"/>
+  <text x="835" y="658" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600">核算闭环</text>
+
+  <!-- ============================================================ -->
+  <!-- REGION 3: 核算闭环 -->
+  <!-- ============================================================ -->
+  <rect x="40" y="664" width="1520" height="210" rx="12" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="10,5"/>
+  <rect x="40" y="664" width="1520" height="32" rx="12" fill="#34d399" fill-opacity="0.12"/>
+  <rect x="40" y="680" width="1520" height="16" fill="#34d399" fill-opacity="0.12"/>
+  <text x="60" y="686" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="700">阶段三 · 核算闭环 — 碳排放核算 + CCER 碳交易经济性评价</text>
+  <text x="1540" y="686" fill="#34d399" font-family="Arial, sans-serif" font-size="11" text-anchor="end">可核算</text>
+
+  <!-- Left: Carbon accounting -->
+  <rect x="60" y="710" width="480" height="145" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+  <text x="300" y="738" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle">碳排放核算</text>
+  <line x1="85" y1="748" x2="515" y2="748" stroke="#34d399" stroke-opacity="0.3" stroke-width="0.5"/>
+
+  <text x="85" y="773" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">① 基准情景：无抽蓄 · 火电深调工况碳排放</text>
+  <text x="85" y="797" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">② 优化情景：有抽蓄 · 火电高效区间碳排放</text>
+  <text x="85" y="821" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">③ Δ 碳减排量 = ① - ② （分省 · 分季 · 分天）</text>
+  <text x="85" y="847" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10">核算标准：生态环境部《发电设施温室气体排放核算指南》</text>
+
+  <!-- Right: CCER economics -->
+  <rect x="565" y="710" width="480" height="145" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+  <text x="805" y="738" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle">CCER 碳交易经济性</text>
+  <line x1="590" y1="748" x2="1020" y2="748" stroke="#34d399" stroke-opacity="0.3" stroke-width="0.5"/>
+
+  <text x="590" y="773" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">④ CCER 碳资产量 = Δ碳减排量 × 碳价（默认80元/tCO₂）</text>
+  <text x="590" y="797" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">⑤ NPV · IRR · 投资回收期测算</text>
+  <text x="590" y="821" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12">⑥ 碳价敏感性分析（60 / 80 / 100 / 120 元/tCO₂）</text>
+  <text x="590" y="847" fill="#34d399" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10">方法学：CM-004-V01 可再生能源并网发电 · 额外性论证</text>
+
+  <!-- Center: calculation flow -->
+  <rect x="1075" y="710" width="180" height="65" rx="6" fill="#0f172a" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="1165" y="738" fill="#fbbf24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">系统自动核算</text>
+  <text x="1165" y="757" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9" text-anchor="middle">碳排放 + 碳交易</text>
+  <text x="1165" y="771" fill="#64748b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="8" text-anchor="middle">参数可调节 · 结果即时输出</text>
+
+  <rect x="1075" y="790" width="180" height="65" rx="6" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="1165" y="818" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="12" font-weight="600" text-anchor="middle">全链条碳经济闭环</text>
+  <text x="1165" y="837" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9" text-anchor="middle">技术减碳 → 方法学 → 碳市场</text>
+
+  <path d="M 540 782 L 1120 750" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrow-emerald)"/>
+  <path d="M 540 790 L 1120 800" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrow-emerald)"/>
+
+  <!-- Big arrow to region 4 -->
+  <path d="M 800 872 L 800 902" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="8,4" marker-end="url(#arrow-violet)"/>
+
+  <!-- ============================================================ -->
+  <!-- REGION 4: 输出成果 -->
+  <!-- ============================================================ -->
+  <rect x="40" y="900" width="1520" height="315" rx="12" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="10,5"/>
+  <rect x="40" y="900" width="1520" height="32" rx="12" fill="#a78bfa" fill-opacity="0.12"/>
+  <rect x="40" y="916" width="1520" height="16" fill="#a78bfa" fill-opacity="0.12"/>
+  <text x="60" y="922" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" font-weight="700">阶段四 · 输出成果 — 四省对比分析 + 决策支持平台</text>
+  <text x="1540" y="922" fill="#a78bfa" font-family="Arial, sans-serif" font-size="11" text-anchor="end">可答辩</text>
+
+  <!-- Output cards -->
+  <rect x="60" y="950" width="340" height="110" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="230" y="978" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle">四省碳减排对比报告</text>
+  <line x1="85" y1="988" x2="375" y2="988" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="85" y="1010" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 陕甘青宁独立优化数据集</text>
+  <text x="85" y="1028" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 碳减排量 · 新能源渗透率</text>
+  <text x="85" y="1046" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 抽发效率 · 碳排放强度变化</text>
+
+  <rect x="425" y="950" width="340" height="110" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="595" y="978" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle">三算法 Benchmark</text>
+  <line x1="450" y1="988" x2="740" y2="988" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="450" y="1010" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· NSGA-II / NSGA-III / MOEA/D</text>
+  <text x="450" y="1028" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· IGD · Spacing · Hypervolume</text>
+  <text x="450" y="1046" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 算法适用性排序 · 选型建议</text>
+
+  <rect x="790" y="950" width="340" height="110" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="960" y="978" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle">CCER 经济评价报告</text>
+  <line x1="815" y1="988" x2="1105" y2="988" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="815" y="1010" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· NPV · IRR · 投资回收期</text>
+  <text x="815" y="1028" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 碳价敏感性分析 (60-120元)</text>
+  <text x="815" y="1046" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· CCER 额外性论证</text>
+
+  <rect x="1155" y="950" width="340" height="110" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="1325" y="978" fill="#a78bfa" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="700" text-anchor="middle">交互式决策平台</text>
+  <line x1="1180" y1="988" x2="1470" y2="988" stroke="#a78bfa" stroke-opacity="0.3" stroke-width="0.5"/>
+  <text x="1180" y="1010" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· Streamlit Web 应用 (已上线)</text>
+  <text x="1180" y="1028" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 四省切换 · 参数灵活调节</text>
+  <text x="1180" y="1046" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11">· 情景分析 · 报告一键导出</text>
+
+  <!-- Final impact bar -->
+  <rect x="60" y="1080" width="1475" height="55" rx="8" fill="rgba(34,211,238,0.06)" stroke="#22d3ee" stroke-width="1"/>
+  <text x="800" y="1104" fill="#22d3ee" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="13" font-weight="600" text-anchor="middle">最终交付：一套可复现 · 可对比 · 可决策的零碳仿真核算平台与标准化评估体系</text>
+  <text x="800" y="1124" fill="#64748b" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" text-anchor="middle">助力新型电力系统源网荷储协同 低碳 · 零碳 · 高质量发展</text>
+
+  <!-- ============================================================ -->
+  <!-- Left vertical: 三个能力标签 -->
+  <!-- ============================================================ -->
+  <rect x="18" y="250" width="28" height="730" rx="5" fill="rgba(251,191,36,0.1)" stroke="#fbbf24" stroke-width="0.8"/>
+
+  <text x="32" y="420" fill="#fbbf24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(-90, 32, 420)">可 答 辩</text>
+  <text x="32" y="520" fill="#fbbf24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(-90, 32, 520)">可 执 行</text>
+  <text x="32" y="740" fill="#fbbf24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(-90, 32, 740)">可 核 算</text>
+  <text x="32" y="1020" fill="#fbbf24" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" font-weight="700" text-anchor="middle" transform="rotate(-90, 32, 1020)">可 答 辩</text>
+
+  <!-- Legend -->
+  <rect x="40" y="1230" width="8" height="8" rx="1" fill="#fb7185"/>
+  <text x="55" y="1239" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9">问题识别</text>
+
+  <rect x="140" y="1230" width="8" height="8" rx="1" fill="#22d3ee"/>
+  <text x="155" y="1239" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9">方法体系</text>
+
+  <rect x="240" y="1230" width="8" height="8" rx="1" fill="#34d399"/>
+  <text x="255" y="1239" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9">核算闭环</text>
+
+  <rect x="340" y="1230" width="8" height="8" rx="1" fill="#a78bfa"/>
+  <text x="355" y="1239" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9">输出成果</text>
+
+  <rect x="440" y="1230" width="8" height="8" rx="1" fill="#60a5fa"/>
+  <text x="455" y="1239" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9">数据层</text>
+
+  <rect x="520" y="1230" width="8" height="8" rx="1" fill="#fbbf24"/>
+  <text x="535" y="1239" fill="#94a3b8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="9">核算节点</text>
+
+  <text x="800" y="1239" fill="#64748b" font-family="Arial, sans-serif" font-size="9" text-anchor="middle">西安理工大学 · 智蓄探碳 · 2026</text>
+</svg>

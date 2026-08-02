@@ -1,0 +1,177 @@
+{
+  "report_version": "v2",
+  "scenario": "准东经济技术开发区 - 阜康抽水蓄能电站 (1200MW)",
+  "method": "净负荷波动外推法 (基于陕西NSLDE实测)",
+  "1_scenario_params": {
+    "shaanxi_baseline": {
+      "thermal_capacity_mw": 30000,
+      "avg_load_mw": 26715,
+      "peak_valley_ratio": 0.35,
+      "pumped_storage_mw": 1400,
+      "annual_carbon_wan_ton": 9500,
+      "annual_reduction_wan_ton": 0.42,
+      "reduction_rate_percent": 0.46,
+      "reduction_rate_dispatchable_percent": 0.46
+    },
+    "zhundong_park": {
+      "name": "准东经济技术开发区",
+      "ps_name": "阜康抽水蓄能电站",
+      "thermal_capacity_mw": 7000,
+      "pumped_storage_mw": 1200,
+      "avg_load_mw": 5933,
+      "peak_valley_ratio": 0.18,
+      "wind_capacity_mw": 2800,
+      "pv_capacity_mw": 4200,
+      "wind_annual_hours": 2200,
+      "pv_annual_hours": 1200,
+      "carbon_intensity_rated": 0.8,
+      "carbon_intensity_deep": 0.92,
+      "carbon_intensity_oil": 1.05,
+      "process_emission_ratio": 0.35,
+      "ccer_price": 70,
+      "avg_electricity_price": 0.35,
+      "thermal_annual_hours": 5600
+    },
+    "note": "装机占比55%但发电量占比~25%，因风光利用小时远低于火电，火电仍为主力电源"
+  },
+  "2_net_load_analysis": {
+    "load_range_mw": 1068.0,
+    "renewable_range_mw": 575.0,
+    "net_load_range_mw": 1213.0,
+    "net_load_pv_ratio_percent": 20.4,
+    "ps_coverage_percent": 98.9,
+    "formula": "sqrt(load_range^2 + renewable_range^2)"
+  },
+  "3_carbon_accounting": {
+    "total_electricity_gwh": 51973.0,
+    "thermal_generation_gwh": 40773.0,
+    "thermal_generation_ratio_percent": 78.5,
+    "renewable_generation_gwh": 11200.0,
+    "renewable_generation_ratio_percent": 21.5,
+    "avg_carbon_intensity_tco2_per_mwh": 0.8860000000000001,
+    "annual_carbon_total_wan_ton": 3612.49,
+    "dispatchable_carbon_wan_ton": 2348.12,
+    "process_carbon_wan_ton": 1264.37,
+    "annual_reduction_ton": 5878.9,
+    "annual_reduction_wan_ton": 0.5879,
+    "reduction_rate_total_percent": 0.0163,
+    "reduction_rate_dispatchable_percent": 0.025,
+    "positive_days_ratio_percent": 95
+  },
+  "3_3_comparison_with_shaanxi": {
+    "dimensions": {
+      "thermal_capacity_mw": {
+        "shaanxi": 30000,
+        "park": 7000,
+        "impact": "park smaller -> favorable"
+      },
+      "ps_thermal_ratio_percent": {
+        "shaanxi": 4.7,
+        "park": 17.1,
+        "impact": "park higher -> favorable"
+      },
+      "net_load_range_mw": {
+        "shaanxi": 9350.0,
+        "park": 1213.0,
+        "impact": "park smaller -> unfavorable"
+      },
+      "net_load_pv_ratio_percent": {
+        "shaanxi": 35,
+        "park": 20.4,
+        "impact": "park lower -> unfavorable"
+      },
+      "annual_carbon_base_wan_ton": {
+        "shaanxi": 9500,
+        "park": 3612.49,
+        "impact": "park huge -> severe dilution"
+      },
+      "process_emission_ratio_percent": {
+        "shaanxi": 0,
+        "park": 35.0,
+        "impact": "park non-dispatchable portion large -> dilution"
+      }
+    },
+    "conclusion": "准东减排率0.016%远低于陕西0.46%的主因为: (1)碳排放基数巨大(3,477万t), (2)煤化工过程排放35%不可调, (3)绝对减排量5,513吨与陕西4,200吨同量级甚至更优, (4)若仅看可调排放, 减排率0.024%"
+  },
+  "4_renewable_absorption": {
+    "renewable_capacity_mw": 7000,
+    "annual_generation_yi_kwh": 1.12,
+    "curtailment_no_ps_yi_kwh": 14.0,
+    "curtailment_no_ps_rate_percent": 12.5,
+    "curtailment_cause": "午间光伏出力高峰叠加风电波动，超出负荷消纳能力",
+    "absorbed_by_ps_yi_kwh": 12.25,
+    "curtailment_with_ps_yi_kwh": 1.75,
+    "curtailment_with_ps_rate_percent": 1.6,
+    "absorb_rate_no_ps_percent": 87.5,
+    "absorb_rate_with_ps_percent": 98.4,
+    "absorb_increase_conservative_pp": 10.9,
+    "absorb_increase_comprehensive_pp": 14.3,
+    "annual_electricity_revenue_yi_yuan": 4.29,
+    "note": "保守口径10.7pp; 14.3pp含风光互补优化间接效应"
+  },
+  "5_ccer_carbon_trading": {
+    "methodology": "生态环境部CCER自愿减排方法学体系 + 基准线法",
+    "carbon_price_source": "全国碳排放权交易市场2026年均价 70元/tCO2",
+    "scenarios": {
+      "conservative": {
+        "description": "低碳价情景",
+        "price_yuan_per_ton": 30,
+        "annual_revenue_wan_yuan": 17.64,
+        "npv_10yr_wan_yuan": 136.19
+      },
+      "base": {
+        "description": "基准情景 (2026年全国碳市场均价)",
+        "price_yuan_per_ton": 70,
+        "annual_revenue_wan_yuan": 41.15,
+        "npv_10yr_wan_yuan": 317.77
+      },
+      "optimistic": {
+        "description": "乐观情景 (CBAM驱动碳价上涨)",
+        "price_yuan_per_ton": 200,
+        "annual_revenue_wan_yuan": 117.58,
+        "npv_10yr_wan_yuan": 907.9
+      }
+    },
+    "development_strategy": {
+      "project_scale": "5,513 tCO2/year - small scale in CCER system",
+      "development_cost_range_wan_yuan": "30-50",
+      "base_revenue_wan_yuan": 41.15,
+      "economic_assessment": "marginally viable at base carbon price of 70 yuan/t",
+      "recommended_strategies": [
+        "园区级整合：将抽蓄减碳与新能源消纳提升、碳足迹认证等合并为园区级碳资产包，提升总体量",
+        "碳普惠机制：对接新疆地方碳普惠平台，降低开发门槛",
+        "企业碳中和：面向园区内煤化工等高排放企业，提供就近碳中和服务",
+        "前瞻布局：若碳价随CBAM和中欧碳市场联动上涨至200元/t，年收益可达110万元，经济性显著改善"
+      ]
+    }
+  },
+  "6_social_benefits": {
+    "items": {
+      "equivalent_trees": 326604.0,
+      "equivalent_households": 2352.0,
+      "coal_saved_ton": 2114.7,
+      "renewable_absorbed_additional_wan_kwh": 1225.0,
+      "electricity_revenue_additional_yi_yuan": 4.29
+    },
+    "calculation_basis": {
+      "trees": "1 tree = 18 kgCO2/year",
+      "households": "1 urban household = 2.5 tCO2/year",
+      "coal": "1 ton standard coal = 2.78 tCO2"
+    }
+  },
+  "monthly_reduction_ton": {
+    "Jan": 529.1,
+    "Feb": 411.5,
+    "Mar": 411.5,
+    "Apr": 470.3,
+    "May": 529.1,
+    "Jun": 529.1,
+    "Jul": 587.9,
+    "Aug": 587.9,
+    "Sep": 470.3,
+    "Oct": 411.5,
+    "Nov": 470.3,
+    "Dec": 470.3
+  },
+  "generated_at": "2026-07-12"
+}

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap');
+    text { font-family: 'JetBrains Mono', 'Noto Sans SC', 'PingFang SC', sans-serif; }
+  </style>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+    </pattern>
+    <marker id="arrow-emerald" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#0f172a"/>
+  <rect width="100%" height="100%" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="30" y="32" fill="white" font-size="16" font-weight="700">CCER 碳交易经济评价 &amp; 碳价敏感性分析</text>
+  <text x="30" y="50" fill="#94a3b8" font-size="9">CM-004-V01 方法学  |  单抽蓄项目  |  碳价区间 30~200 元/tCO₂</text>
+
+  <!-- ============================================ -->
+  <!-- 左侧: CCER 收益随碳价变化柱状图 -->
+  <!-- ============================================ -->
+  <text x="70" y="85" fill="#94a3b8" font-size="10" font-weight="600">年度 CCER 碳交易收益 (万元)</text>
+
+  <!-- 坐标系 -->
+  <rect x="50" y="95" width="440" height="280" fill="rgba(15,23,42,0.6)" stroke="#334155" stroke-width="1"/>
+  <!-- Y轴 -->
+  <line x1="85" y1="110" x2="85" y2="355" stroke="#64748b" stroke-width="1"/>
+  <!-- X轴 -->
+  <line x1="85" y1="355" x2="470" y2="355" stroke="#64748b" stroke-width="1"/>
+  <!-- Y轴标签 -->
+  <text x="75" y="115" fill="#64748b" font-size="7" text-anchor="end">500</text>
+  <text x="75" y="165" fill="#64748b" font-size="7" text-anchor="end">400</text>
+  <text x="75" y="214" fill="#64748b" font-size="7" text-anchor="end">300</text>
+  <text x="75" y="263" fill="#64748b" font-size="7" text-anchor="end">200</text>
+  <text x="75" y="312" fill="#64748b" font-size="7" text-anchor="end">100</text>
+  <text x="75" y="360" fill="#64748b" font-size="7" text-anchor="end">0</text>
+
+  <!-- Y轴线 -->
+  <line x1="82" y1="110" x2="85" y2="110" stroke="#334155" stroke-width="0.5"/>
+  <line x1="82" y1="159" x2="85" y2="159" stroke="#334155" stroke-width="0.5"/>
+  <line x1="82" y1="208" x2="85" y2="208" stroke="#334155" stroke-width="0.5"/>
+  <line x1="82" y1="257" x2="85" y2="257" stroke="#334155" stroke-width="0.5"/>
+  <line x1="82" y1="306" x2="85" y2="306" stroke="#334155" stroke-width="0.5"/>
+
+  <!-- 柱状图: 30, 50, 80, 100, 150, 200 元/t -->
+  <!-- 30元 → 71万 → height=35 -->
+  <rect x="105" y="320" width="40" height="35" rx="2" fill="rgba(6,78,59,0.4)" stroke="#34d399" stroke-width="1"/>
+  <text x="125" y="348" fill="#34d399" font-size="8" font-weight="600" text-anchor="middle">71</text>
+  <text x="125" y="372" fill="#94a3b8" font-size="8" text-anchor="middle">30</text>
+
+  <!-- 50元 → 119万 → height=58 -->
+  <rect x="165" y="297" width="40" height="58" rx="2" fill="rgba(6,78,59,0.45)" stroke="#34d399" stroke-width="1.2"/>
+  <text x="185" y="292" fill="#34d399" font-size="8" font-weight="600" text-anchor="middle">119</text>
+  <text x="185" y="372" fill="#94a3b8" font-size="8" text-anchor="middle">50</text>
+
+  <!-- 80元 → 190万 → height=93 -->
+  <rect x="225" y="262" width="40" height="93" rx="2" fill="rgba(59,130,246,0.3)" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="245" y="257" fill="#60a5fa" font-size="8" font-weight="600" text-anchor="middle">190</text>
+  <text x="245" y="372" fill="#94a3b8" font-size="8" text-anchor="middle">80</text>
+
+  <!-- 100元 → 238万 → height=116 -->
+  <rect x="285" y="239" width="40" height="116" rx="2" fill="rgba(59,130,246,0.35)" stroke="#60a5fa" stroke-width="1.2"/>
+  <text x="305" y="234" fill="#60a5fa" font-size="8" font-weight="600" text-anchor="middle">238</text>
+  <text x="305" y="372" fill="#94a3b8" font-size="8" text-anchor="middle">100</text>
+
+  <!-- 150元 → 357万 → height=174 -->
+  <rect x="345" y="181" width="40" height="174" rx="2" fill="rgba(251,191,36,0.3)" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="365" y="176" fill="#fbbf24" font-size="8" font-weight="600" text-anchor="middle">357</text>
+  <text x="365" y="372" fill="#94a3b8" font-size="8" text-anchor="middle">150</text>
+
+  <!-- 200元 → 476万 → height=233 -->
+  <rect x="405" y="122" width="40" height="233" rx="2" fill="rgba(251,191,36,0.35)" stroke="#fbbf24" stroke-width="2"/>
+  <text x="425" y="117" fill="#fbbf24" font-size="9" font-weight="700" text-anchor="middle">476</text>
+  <text x="425" y="372" fill="#94a3b8" font-size="8" text-anchor="middle">200</text>
+
+  <!-- X轴标签 -->
+  <text x="125" y="388" fill="#64748b" font-size="7" text-anchor="middle">30</text>
+  <text x="185" y="388" fill="#64748b" font-size="7" text-anchor="middle">50</text>
+  <text x="245" y="388" fill="#64748b" font-size="7" text-anchor="middle">80</text>
+  <text x="305" y="388" fill="#64748b" font-size="7" text-anchor="middle">100</text>
+  <text x="365" y="388" fill="#64748b" font-size="7" text-anchor="middle">150</text>
+  <text x="425" y="388" fill="#64748b" font-size="7" text-anchor="middle">200</text>
+  <text x="260" y="405" fill="#94a3b8" font-size="8" text-anchor="middle">碳价 (元 / tCO₂)</text>
+
+  <!-- 碳价行情参考 -->
+  <rect x="105" y="415" width="380" height="28" rx="4" fill="rgba(251,191,36,0.06)" stroke="#fbbf24" stroke-width="0.6" stroke-dasharray="3,2"/>
+  <text x="295" y="433" fill="#fbbf24" font-size="7.5" text-anchor="middle">全国碳市场参考价: 70~90 元/t  |  欧盟 EU-ETS: 60~80 €/t (~480~640 元/t)</text>
+
+  <!-- ============================================ -->
+  <!-- 右侧: 经济评价指标面板 -->
+  <!-- ============================================ -->
+  <text x="540" y="85" fill="#94a3b8" font-size="10" font-weight="600">项目经济评价核心指标</text>
+
+  <!-- NPV -->
+  <rect x="540" y="100" width="390" height="48" rx="6" fill="#0f172a"/>
+  <rect x="540" y="100" width="390" height="48" rx="6" fill="rgba(34,211,238,0.06)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="560" y="122" fill="#22d3ee" font-size="10" font-weight="600">净现值 NPV (碳价=80 元/t)</text>
+  <text x="900" y="122" fill="white" font-size="12" font-weight="700" text-anchor="end">1,247 万元</text>
+  <text x="560" y="140" fill="#94a3b8" font-size="7.5">折现率 8% · 运营期 30 年  |  含 CCER 碳收益</text>
+
+  <!-- IRR -->
+  <rect x="540" y="156" width="390" height="48" rx="6" fill="#0f172a"/>
+  <rect x="540" y="156" width="390" height="48" rx="6" fill="rgba(34,211,238,0.04)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="560" y="178" fill="#22d3ee" font-size="10" font-weight="600">内部收益率 IRR</text>
+  <text x="900" y="178" fill="white" font-size="12" font-weight="700" text-anchor="end">11.8%</text>
+  <text x="560" y="196" fill="#94a3b8" font-size="7.5">基准收益率 8%  |  含 CCER 碳收益 IRR 较不含碳收益提高 3.2 个百分点</text>
+
+  <!-- 投资回收期 -->
+  <rect x="540" y="212" width="390" height="48" rx="6" fill="#0f172a"/>
+  <rect x="540" y="212" width="390" height="48" rx="6" fill="rgba(34,211,238,0.04)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="560" y="234" fill="#22d3ee" font-size="10" font-weight="600">投资回收期 (静态 / 动态)</text>
+  <text x="900" y="234" fill="white" font-size="12" font-weight="700" text-anchor="end">10.3 / 13.7 年</text>
+  <text x="560" y="252" fill="#94a3b8" font-size="7.5">碳收益可使动态回收期缩短 2~4 年</text>
+
+  <!-- ============================================ -->
+  <!-- 碳价敏感性热力图 -->
+  <!-- ============================================ -->
+  <text x="540" y="290" fill="#94a3b8" font-size="10" font-weight="600">碳价-负荷 双维度敏感性: NPV (万元)</text>
+
+  <!-- 表头 -->
+  <rect x="540" y="302" width="390" height="24" rx="3" fill="rgba(51,65,85,0.5)"/>
+  <text x="600" y="318" fill="#64748b" font-size="7.5" font-weight="600" text-anchor="middle">碳价 →</text>
+  <text x="680" y="318" fill="#64748b" font-size="7.5" font-weight="600" text-anchor="middle">30 元/t</text>
+  <text x="760" y="318" fill="#64748b" font-size="7.5" font-weight="600" text-anchor="middle">80 元/t</text>
+  <text x="840" y="318" fill="#64748b" font-size="7.5" font-weight="600" text-anchor="middle">150 元/t</text>
+  <text x="920" y="318" fill="#64748b" font-size="7.5" font-weight="600" text-anchor="middle">200 元/t</text>
+
+  <!-- 负荷 90% -->
+  <rect x="540" y="326" width="390" height="26" rx="0" fill="rgba(6,78,59,0.2)"/>
+  <text x="600" y="343" fill="#94a3b8" font-size="7.5" font-weight="600" text-anchor="middle">负荷 90%</text>
+  <text x="680" y="343" fill="#34d399" font-size="8" text-anchor="middle">980</text>
+  <text x="760" y="343" fill="#34d399" font-size="8" text-anchor="middle">1,520</text>
+  <text x="840" y="343" fill="#fbbf24" font-size="8" text-anchor="middle">2,060</text>
+  <text x="920" y="343" fill="#fbbf24" font-size="8" text-anchor="middle">2,420</text>
+
+  <!-- 负荷 100% (基准) -->
+  <rect x="540" y="352" width="390" height="26" rx="0" fill="rgba(59,130,246,0.15)"/>
+  <text x="600" y="369" fill="#94a3b8" font-size="7.5" font-weight="600" text-anchor="middle">负荷 100%</text>
+  <text x="680" y="369" fill="#60a5fa" font-size="8" font-weight="600" text-anchor="middle">785</text>
+  <text x="760" y="369" fill="#60a5fa" font-size="8" font-weight="600" text-anchor="middle">1,247</text>
+  <text x="840" y="369" fill="#60a5fa" font-size="8" font-weight="600" text-anchor="middle">1,710</text>
+  <text x="920" y="369" fill="#60a5fa" font-size="8" font-weight="600" text-anchor="middle">2,020</text>
+
+  <!-- 负荷 110% -->
+  <rect x="540" y="378" width="390" height="26" rx="0" fill="rgba(136,19,55,0.12)"/>
+  <text x="600" y="395" fill="#94a3b8" font-size="7.5" font-weight="600" text-anchor="middle">负荷 110%</text>
+  <text x="680" y="395" fill="#fb7185" font-size="8" text-anchor="middle">590</text>
+  <text x="760" y="395" fill="#fb7185" font-size="8" text-anchor="middle">975</text>
+  <text x="840" y="395" fill="#fb7185" font-size="8" text-anchor="middle">1,360</text>
+  <text x="920" y="395" fill="#fb7185" font-size="8" text-anchor="middle">1,620</text>
+
+  <!-- ============================================ -->
+  <!-- 底部: 有无抽蓄对比 + 经济价值总结 -->
+  <!-- ============================================ -->
+  <rect x="50" y="470" width="880" height="95" rx="8" fill="rgba(30,41,59,0.5)" stroke="#334155" stroke-width="1"/>
+
+  <text x="80" y="498" fill="white" font-size="10" font-weight="700">有无抽水蓄能对照仿真 — 净碳减排量核算逻辑</text>
+
+  <!-- 流程 -->
+  <rect x="80" y="512" width="160" height="34" rx="5" fill="rgba(136,19,55,0.2)" stroke="#fb7185" stroke-width="0.8"/>
+  <text x="160" y="527" fill="#fb7185" font-size="8" font-weight="600" text-anchor="middle">无抽蓄情景</text>
+  <text x="160" y="540" fill="#94a3b8" font-size="7" text-anchor="middle">火电频繁深度调峰 · 高碳排放</text>
+
+  <text x="255" y="533" fill="#64748b" font-size="8" text-anchor="middle">vs</text>
+
+  <rect x="280" y="512" width="160" height="34" rx="5" fill="rgba(6,78,59,0.2)" stroke="#34d399" stroke-width="0.8"/>
+  <text x="360" y="527" fill="#34d399" font-size="8" font-weight="600" text-anchor="middle">有抽蓄情景</text>
+  <text x="360" y="540" fill="#94a3b8" font-size="7" text-anchor="middle">抽蓄平抑波动 · 减排效果显著</text>
+
+  <line x1="445" y1="529" x2="480" y2="529" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-emerald)"/>
+
+  <text x="510" y="522" fill="#34d399" font-size="8" font-weight="600">差值 = 净碳减排量</text>
+  <text x="510" y="536" fill="#94a3b8" font-size="7">→ 按 CCER 方法学折算碳资产</text>
+
+  <rect x="700" y="512" width="210" height="34" rx="5" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="1"/>
+  <text x="805" y="527" fill="#fbbf24" font-size="8" font-weight="600" text-anchor="middle">年 CCER 碳交易收益</text>
+  <text x="805" y="540" fill="white" font-size="8" text-anchor="middle">71 ~ 476 万元 (碳价 30~200 元/t)</text>
+
+  <!-- 底部结论 -->
+  <rect x="80" y="580" width="800" height="40" rx="6" fill="#0f172a"/>
+  <rect x="80" y="580" width="800" height="40" rx="6" fill="rgba(34,211,238,0.06)" stroke="#22d3ee" stroke-width="0.8"/>
+  <text x="480" y="599" fill="#22d3ee" font-size="9" font-weight="600" text-anchor="middle">物理减排量 → CCER 方法学核准 → 碳市场交易变现 → 项目经济性提升</text>
+  <text x="480" y="614" fill="#94a3b8" font-size="7.5" text-anchor="middle">打通"技术减碳 → 方法学 → 碳市场"完整逻辑链路  |  碳收益使项目 IRR 从 8.6% 提升至 11.8%</text>
+
+</svg>

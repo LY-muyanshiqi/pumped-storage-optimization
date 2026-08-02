@@ -1,0 +1,25 @@
+# 核心算法文件 — LFS 追踪但不在公开 zip 中
+全年抽蓄减碳效益优化计算/nslde.m -export-ignore
+全年抽蓄减碳效益优化计算/nslde_compact.m -export-ignore
+全年抽蓄减碳效益优化计算/evaluate_objective.m -export-ignore
+全年抽蓄减碳效益优化计算/genetic_operator.m -export-ignore
+全年抽蓄减碳效益优化计算/initialize_variables.m -export-ignore
+全年抽蓄减碳效益优化计算/non_domination_sort_mod.m -export-ignore
+全年抽蓄减碳效益优化计算/process.m -export-ignore
+全年抽蓄减碳效益优化计算/compromise_solution.m -export-ignore
+全年抽蓄减碳效益优化计算/tanpafangjisuan.m -export-ignore
+全年抽蓄减碳效益优化计算/tournament_selection.m -export-ignore
+全年抽蓄减碳效益优化计算/replace_chromosome.m -export-ignore
+全年抽蓄减碳效益优化计算/objective_description_function.m -export-ignore
+全年抽蓄减碳效益优化计算/back_calculation.m -export-ignore
+全年抽蓄减碳效益优化计算/main.m -export-ignore
+全年抽蓄减碳效益优化计算/run_multi_province.m -export-ignore
+全年抽蓄减碳效益优化计算/run_single_province.m -export-ignore
+
+# 核心数据文件
+全年抽蓄减碳效益优化计算/*.txt -export-ignore
+全年抽蓄减碳效益优化计算/*.npy -export-ignore
+前端封装/frontend/*.txt -export-ignore
+前端封装/frontend/*.npy -export-ignore
+榆林园区数据/yulin_nslde_data/*.txt -export-ignore
+榆林园区数据/yulin_nslde_data/*.npy -export-ignore

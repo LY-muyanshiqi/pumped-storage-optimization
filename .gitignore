@@ -1,0 +1,42 @@
+# MATLAB 临时文件
+*.log
+*.asv
+*.mat
+*.m~
+
+# MATLAB 大文件 (>100MB 不应进 git)
+*_A_nslde.mat
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ERA5 temp output (generated files stay in repo)
+era5_output/
+
+# Backup files
+*.bak
+
+# Node dependencies (配图 SVG→PNG 工具)
+node_modules/
+
+# GStack tooling artifacts
+.gstack/
+
+# Sensitive personal data
+copyright-owner.json
+
+# Frontend data files (copied from 全年抽蓄减碳效益优化计算/)
+前端封装/frontend/data/

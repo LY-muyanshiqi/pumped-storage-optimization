@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "description": "四省份夏季典型日三算法对比结果",
+    "population_size": 100,
+    "generations": 200,
+    "random_seed": 42,
+    "metrics": [
+      "IGD",
+      "Spacing",
+      "Hypervolume"
+    ],
+    "ranking_weights": {
+      "IGD": 0.4,
+      "Spacing": 0.3,
+      "Hypervolume": 0.3
+    },
+    "date": "2026-07-10"
+  },
+  "results": {
+    "shaanxi": {
+      "NSGA-II (改进)": {
+        "IGD": 0.014367,
+        "Spacing": 0.038768,
+        "Hypervolume": 0.923199
+      },
+      "NSGA-III": {
+        "IGD": 0.026973,
+        "Spacing": 0.029681,
+        "Hypervolume": 0.770279
+      },
+      "MOEA/D": {
+        "IGD": 0.021452,
+        "Spacing": 0.055985,
+        "Hypervolume": 0.790167
+      },
+      "_ranking": [
+        "NSGA-II (改进)",
+        "NSGA-III",
+        "MOEA/D"
+      ]
+    },
+    "gansu": {
+      "NSGA-II (改进)": {
+        "IGD": 0.020037,
+        "Spacing": 0.015515,
+        "Hypervolume": 0.946991
+      },
+      "NSGA-III": {
+        "IGD": 0.031649,
+        "Spacing": 0.03137,
+        "Hypervolume": 0.773637
+      },
+      "MOEA/D": {
+        "IGD": 0.024585,
+        "Spacing": 0.039127,
+        "Hypervolume": 0.778713
+      },
+      "_ranking": [
+        "NSGA-II (改进)",
+        "MOEA/D",
+        "NSGA-III"
+      ]
+    },
+    "qinghai": {
+      "NSGA-II (改进)": {
+        "IGD": 0.015343,
+        "Spacing": 0.022281,
+        "Hypervolume": 0.911185
+      },
+      "NSGA-III": {
+        "IGD": 0.01779,
+        "Spacing": 0.033764,
+        "Hypervolume": 0.797627
+      },
+      "MOEA/D": {
+        "IGD": 0.031402,
+        "Spacing": 0.053555,
+        "Hypervolume": 0.729951
+      },
+      "_ranking": [
+        "NSGA-II (改进)",
+        "NSGA-III",
+        "MOEA/D"
+      ]
+    },
+    "ningxia": {
+      "NSGA-II (改进)": {
+        "IGD": 0.016742,
+        "Spacing": 0.02981,
+        "Hypervolume": 0.854645
+      },
+      "NSGA-III": {
+        "IGD": 0.027151,
+        "Spacing": 0.030116,
+        "Hypervolume": 0.758457
+      },
+      "MOEA/D": {
+        "IGD": 0.043722,
+        "Spacing": 0.058969,
+        "Hypervolume": 0.82126
+      },
+      "_ranking": [
+        "NSGA-II (改进)",
+        "NSGA-III",
+        "MOEA/D"
+      ]
+    }
+  }
+}
