@@ -37,6 +37,3 @@ node_modules/
 
 # Sensitive personal data
 copyright-owner.json
-
-# Frontend data files (copied from 全年抽蓄减碳效益优化计算/)
-前端封装/frontend/data/
