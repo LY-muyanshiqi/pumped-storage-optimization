@@ -23,7 +23,7 @@ def render(data, derived):
     """, unsafe_allow_html=True)
 
     benchmark_path = os.path.join(
-        os.path.dirname(os.path.dirname(os.path.dirname(__file__))),
+        os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(__file__)))),
         '全年抽蓄减碳效益优化计算', 'benchmark_results.json'
     )
     with open(benchmark_path, 'r', encoding='utf-8') as f:
