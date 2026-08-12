@@ -26,7 +26,7 @@ warnings.filterwarnings('ignore')
 IMAGE_DIR = os.path.join(os.path.dirname(__file__), 'static', 'images')
 
 st.set_page_config(
-    page_title="新型电力系统下抽水蓄能减碳效益优化核算系统",
+    page_title="计及碳交易的风光水火蓄零碳园区核算系统",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -115,7 +115,7 @@ def main():
         derived = get_derived_data(data)
 
         prov_name = dl.PROVINCES[province][0]
-        st.markdown(f'<h1 class="main-title">⚡ 新型电力系统下抽水蓄能减碳效益优化核算系统</h1>', unsafe_allow_html=True)
+        st.markdown(f'<h1 class="main-title">⚡ 计及碳交易的风光水火蓄零碳园区核算系统</h1>', unsafe_allow_html=True)
         st.markdown(f'<p class="sub-title">基于NSLDE多目标优化算法 | 全年8760小时调度 | 当前省份：{prov_name}</p>', unsafe_allow_html=True)
 
         # 时间范围选择
@@ -208,7 +208,7 @@ def main():
         report_html = report.generate_html_report(data, derived, params=st.session_state.get('custom_params'))
         st.sidebar.download_button(
             label="📥 导出综合报告 (HTML)", data=report_html,
-            file_name="抽水蓄能减碳效益优化_综合报告.html", mime="text/html", width='stretch'
+            file_name="计及碳交易的风光水火蓄零碳园区核算系统_综合报告.html", mime="text/html", width='stretch'
         )
 
         # ======== 全局 KPI 状态条 ========
@@ -243,7 +243,7 @@ def main():
         st.markdown("---")
         st.markdown("""
         <div style="text-align: center; color: #8ba4c4; padding: 20px;">
-            <p>新型电力系统下抽水蓄能减碳效益优化核算系统 | Powered by NSLDE</p>
+            <p>计及碳交易的风光水火蓄零碳园区核算系统 | Powered by NSLDE</p>
             <p style="font-size: 0.8rem;">数据周期: 全年8760小时 | 更新日期: 2026-08-02</p>
         </div>
         """, unsafe_allow_html=True)
