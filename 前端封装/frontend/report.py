@@ -1,6 +1,6 @@
 """
 报告生成模块 — HTML综合报告导出
-火电深度调峰+计及碳交易的风光水火蓄零碳园区核算系统
+火电深度调峰+抽水蓄能减碳效益优化系统
 """
 
 import datetime
@@ -36,7 +36,7 @@ def generate_html_report(data, derived, params=None):
 
     html = f"""<!DOCTYPE html>
 <html lang="zh">
-<head><meta charset="UTF-8"><title>计及碳交易的风光水火蓄零碳园区核算系统 — 综合报告</title>
+<head><meta charset="UTF-8"><title>抽水蓄能减碳效益优化 — 综合报告</title>
 <style>
 body {{ font-family: 'Microsoft YaHei', sans-serif; background: #0a1628; color: #e0e6ed; max-width: 800px; margin: auto; padding: 40px 20px; }}
 h1 {{ color: #00d4ff; border-bottom: 2px solid rgba(0,212,255,0.3); padding-bottom: 12px; }}
@@ -47,11 +47,11 @@ th {{ background: rgba(0,212,255,0.15); }}
 .footer {{ color: #8ba4c4; font-size: 0.8rem; margin-top: 40px; text-align: center; }}
 </style></head>
 <body>
-<h1>⚡ 计及碳交易的风光水火蓄零碳园区核算系统 — 综合报告</h1>
+<h1>⚡ 抽水蓄能减碳效益优化核算系统 — 综合报告</h1>
 <p>生成时间: {now} | 数据周期: 全年8760小时</p>
 <h3>关键指标</h3>
 <table><tr><th>指标</th><th>数值</th></tr>{rows}</table>
 {params_html}
-<p class="footer">计及碳交易的风光水火蓄零碳园区核算系统 | Powered by NSLDE</p>
+<p class="footer">新型电力系统下抽水蓄能减碳效益优化核算系统 | Powered by NSLDE</p>
 </body></html>"""
     return html

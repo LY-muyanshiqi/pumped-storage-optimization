@@ -388,7 +388,7 @@ th {{ background: rgba(0,212,255,0.15); }}
 电网排放因子: 中国生态环境部 2024年度值 ({GRID_EMISSION_FACTOR} tCO₂/MWh)<br>
 碳价参考: 全国碳排放权交易市场 ({carb_price} 元/tCO₂)</p>
 </div>
-<div class="footer">计及碳交易的风光水火蓄零碳园区核算系统 | Powered by NSLDE</div>
+<div class="footer">新型电力系统下抽水蓄能减碳效益优化核算系统 | Powered by NSLDE</div>
 </body></html>"""
 
 
